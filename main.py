@@ -11,7 +11,10 @@ line -- plus the stricter shape this entry promises: no carriage
 return, line feed or tab anywhere, no leading or trailing padding,
 and a UTF-8 round-trip that returns the identical string. After
 writing, the file is read back and asserted byte-for-byte, so a
-short or padded write can never slip through silently.
+short or padded write can never slip through silently. The recipe
+itself is the entry: a chicken-kombu broth, shrimp-head oil as the
+aroma, shio-yuzu tare measured into the warmed bowl, noodles cooked
+separately, and the shrimp, egg and scallions to finish.
 """
 
 import os
@@ -22,7 +25,9 @@ from pathlib import Path
 # nobody eats become the aroma; put the shio-yuzu tare and shrimp oil
 # in the warmed bowl, add the hot broth, then noodles cooked
 # separately so their starch never clouds the soup; finish with the
-# shrimp themselves, a 6.5-minute egg and scallions.
+# shrimp themselves, a 6.5-minute egg and scallions. Every quantity
+# is measured -- tare, oil, broth, noodle weight and time -- so the
+# line can be cooked from exactly as written tonight.
 RECIPE = (
     "Simmer chicken backs, kombu 90 min; fry shrimp heads 4 min for "
     "oil; 30ml shio-yuzu tare+1 tsp shrimp oil in warmed bowl, 400ml "
